@@ -89,7 +89,7 @@
 		"postprocessing": "^6.39.6",
 		"qrcode.vue": "^3.11.0",
 		"three": "^0.172.0",
-		"vue-i18n": "^11.4.18",
+		"vue-i18n": "^11.4.22",
 		"vue-select": "4.0.0-beta.6",
 		"vue-typed-virtual-list": "^1.0.10",
 		"vue3-ace-editor": "^2.2.4",
