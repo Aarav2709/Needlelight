@@ -74,7 +74,7 @@
 		"apexcharts": "^8.7.0",
 		"colord": "^2.10.0",
 		"dayjs": "^1.11.23",
-		"dompurify": "^3.4.17",
+		"dompurify": "^3.5.0",
 		"es-toolkit": "^1.53.2",
 		"flatpickr": "^4.6.13",
 		"floating-vue": "^5.4.0",
