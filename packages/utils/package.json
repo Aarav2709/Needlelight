@@ -9,23 +9,23 @@
 		"fix": "eslint . --fix && prettier --write ."
 	},
 	"devDependencies": {
-		"@modrinth/api-client": "^0.71.0",
+		"@modrinth/api-client": "^0.127.0",
 		"@modrinth/tooling-config": "workspace:*"
 	},
 	"dependencies": {
-		"@codemirror/commands": "^6.11.1",
-		"@codemirror/lang-markdown": "^6.5.2",
+		"@codemirror/commands": "^6.11.2",
+		"@codemirror/lang-markdown": "^6.5.3",
 		"@codemirror/language": "^6.13.1",
 		"@codemirror/state": "^6.7.6",
-		"@codemirror/view": "^6.43.15",
+		"@codemirror/view": "^6.44.2",
 		"@types/markdown-it": "^14.2.0",
-		"@types/three": "^0.172.0",
+		"@types/three": "^0.187.0",
 		"dayjs": "^1.11.23",
 		"highlight.js": "^11.12.0",
 		"highlightjs-mcfunction": "github:modrinth/better-highlightjs-mcfunction",
 		"markdown-it": "^15.0.3",
 		"ofetch": "^1.5.1",
-		"three": "^0.172.0",
+		"three": "^0.187.0",
 		"xss": "^1.0.17"
 	}
 }
